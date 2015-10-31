@@ -1,0 +1,1 @@
+**Vectorization** - use matrix multiplication to avoid for-loop. 
