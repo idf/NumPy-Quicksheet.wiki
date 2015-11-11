@@ -11,9 +11,7 @@ def forward(self):
         for j in xrange(self.I):
             i_op = np.argmax(self.l_op[:, t-1] + np.log(self.a[:, j]))
             self.phi[j, t] = i_op
-            self.l_op[j, t] = (
-                self.l_op[i_op, t-1] + np.log(self.a[i_op, j])
-            )
+            self.l_op[j, t] = (self.l_op[i_op, t-1] + np.log(self.a[i_op, j]))
             self.l_op[j, t] += np.log(self.b[j, self.o[t]])
 ```
 
