@@ -1,3 +1,7 @@
+# Tensor
+The `np.array` and `np.ndarray` are [tensor](https://en.wikipedia.org/wiki/Tensor).
+
+# Array 
 Simple access will reduce the dimension
 ```python
 test = numpy.array([[1, 2], [3, 4], [5, 6]])
