@@ -27,3 +27,20 @@ def forward(self):
         self.l_op[:, t] = np.max(np.log(self.a) + self.l_op[:, t-1], axis=1)
         self.l_op[:, t] += np.log(self.b[:, self.o[t]])
 ```
+
+## repeat vectors to matrix
+```
+In [12]: x = array([1,2,3])
+
+In [13]: repeat(x[:,newaxis], 3, 1)
+Out[13]: 
+array([[1, 1, 1],
+       [2, 2, 2],
+       [3, 3, 3]])
+
+In [14]: repeat(x[newaxis,:], 3, 0)
+Out[14]: 
+array([[1, 2, 3],
+       [1, 2, 3],
+       [1, 2, 3]])
+```
