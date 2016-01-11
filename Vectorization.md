@@ -29,7 +29,7 @@ def forward(self):
 ```
 
 ## repeat vectors to matrix
-```
+```py
 In [12]: x = array([1,2,3])
 
 In [13]: repeat(x[:,newaxis], 3, 1)
