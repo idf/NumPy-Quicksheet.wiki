@@ -30,15 +30,15 @@ def forward(self):
 
 ## repeat vectors to matrix
 ```py
-In [12]: x = array([1,2,3])
+In [12]: x = np.array([1,2,3])
 
-In [13]: repeat(x[:,newaxis], 3, 1)
+In [13]: np.repeat(x[:,np.newaxis], 3, 1)
 Out[13]: 
 array([[1, 1, 1],
        [2, 2, 2],
        [3, 3, 3]])
 
-In [14]: repeat(x[newaxis,:], 3, 0)
+In [14]: np.repeat(x[np.newaxis,:], 3, 0)
 Out[14]: 
 array([[1, 2, 3],
        [1, 2, 3],
