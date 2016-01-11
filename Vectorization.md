@@ -44,3 +44,14 @@ array([[1, 2, 3],
        [1, 2, 3],
        [1, 2, 3]])
 ```
+
+## Nearest Neighbor
+```py
+def predict(self, x):
+    x_mat = np.repeat(x[:, np.newaxis], self.data.T, 1)
+    dist = self.data.X - x_mat
+    dist = np.power(dist, 2)
+    dist = np.sum(dist, 0)
+    idx = np.argmin(dist)
+    return self.data.Y[idx]
+```
