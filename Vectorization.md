@@ -1,6 +1,6 @@
 **Vectorization** - use matrix multiplication to avoid for-loop. 
 
-# Viterbi Algorithm 
+## Viterbi Algorithm 
 ```python
 def forward(self):
     """
