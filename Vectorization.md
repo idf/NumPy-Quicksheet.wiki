@@ -69,3 +69,16 @@ for i, g in enumerate(gaussians):
     g.X = X[:, Y==i]
 ```
 
+## Prediction
+```py
+def predict(self, X):
+    predict = np.zeros((len(self.gaussians), X.shape[1]))
+    for i, g in enumerate(self.gaussians):
+        predict[i, :] = np.log(
+            g.X.shape[1]/float(self.T)*
+            # transpose
+            multivariate_normal.pdf(X.T, g.mu, g.smoothed_Sigma).T
+        )
+
+    return np.argmax(predict, axis=0)
+```
