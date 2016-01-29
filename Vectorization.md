@@ -55,3 +55,17 @@ def predict(self, x):
     idx = np.argmin(dist)
     return self.data.Y[idx]
 ```
+
+## group by class ==
+```py
+#for t in xrange(T):
+#    y = Y[t]
+#    x = X[:, t]
+#    gaussians[y].X = np.c_[gaussians[y].X, x.reshape(self.dim, 1)]
+#    print t
+
+# vectorization
+for i, g in enumerate(gaussians):
+    g.X = X[:, Y==i]
+```
+
