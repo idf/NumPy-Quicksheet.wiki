@@ -82,3 +82,23 @@ def predict(self, X):
 
     return np.argmax(predict, axis=0)
 ```
+
+## Logistic Regression
+```py
+    def first_derivative(self, X, Y, w):
+        """
+        Calculate the 1st derivative of log-loss function
+        """
+        d, T = X.shape
+        sigma = logistic.cdf(np.multiply(-Y, np.dot(w.T, X)))
+        ret = np.multiply(sigma, Y)
+        ret = np.multiply(np.repeat(ret[np.newaxis, :], d, axis=0), X)
+        ret = np.sum(ret, axis=1)
+        return ret
+
+    def log_loss(self, X, Y, w):
+        L = np.log(logistic.cdf(np.multiply(Y, np.dot(w.T, X))))
+        L = np.sum(L)
+        L = -L
+        return L
+```
