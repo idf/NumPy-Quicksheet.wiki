@@ -102,3 +102,11 @@ def predict(self, X):
         L = -L
         return L
 ```
+
+## Vectorize a Function
+Vectorize the function and then apply it directly to a Numpy array.
+
+Better to specify an explicit output type directly when vectorizing:
+```py
+f = numpy.vectorize(f, otypes=[numpy.float])
+```
