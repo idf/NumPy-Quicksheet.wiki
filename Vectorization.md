@@ -1,5 +1,8 @@
 **Vectorization** - use matrix multiplication to avoid for-loop. 
 
+## Axis
+![](http://i.stack.imgur.com/DL0iQ.jpg)
+
 ## Viterbi Algorithm 
 ```python
 def forward(self):
