@@ -59,6 +59,10 @@ def predict(self, x):
     return self.data.Y[idx]
 ```
 
+**Center Data**
+```py
+X = X - np.repeat(mu[:, np.newaxis], T, axis=1)
+```
 ## group by class ==
 ```py
 #for t in xrange(T):
