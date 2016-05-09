@@ -11,4 +11,7 @@ np.vdot(w, X[:, [t]])  # return scalar value
 X.mean(axis=0)  # np.mean(X, axis=0)
 X.sum(axis=0)
 X.dot(Y)
+
+# However, element-wise must be np.xxx
+np.divide(X, 2)
 ```
